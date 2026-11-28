@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+.factory/
+runs/*
+!runs/.gitkeep
+releases/*
+!releases/.gitkeep
